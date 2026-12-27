@@ -1,0 +1,139 @@
+﻿number,category,question,answer,source_pages,response_seconds,ollama_memory_MB,manual_correctness,notes
+1,easy,What is the name of the university programme?,The name of the university programme is the B.Tech Computer Science and Engineering programme.,"43,9,1",45.37,0,,
+2,easy,Which engineering branch does this syllabus cover?,"Based on the provided document passages, the syllabus covers the ""Bachelor of Technology in Computer Science & Engineering, with Honours.""","4,8,9",46.98,0,,
+3,easy,Which syllabus scheme is mentioned?,B. Tech. – Computer Science & Engineering (2024 SCHEME),"8,2,43",27.82,0,,
+4,easy,What is the purpose of the curriculum?,The purpose of the curriculum is to provide comprehensive training and understanding of Computer Science and Engineering.,"8,1,2",14.13,0,,
+5,easy,What are the programme outcomes?,"The programme outcomes are:
+
+1. Understand the importance of one's responsibilities towards society.
+2. Analyze environmental and societal problems/issues and design solutions for the same.
+3. Evaluate the existing system and.
+
+The information is supported by the following passage:
+
+Page 9: 2024 Syllabus – University of Calicut Page 8 DEPARTMENTS: Each course offered by a department and their two-letter course prefix is given in the table:- Departments and their codes Sl. No Department Course Prefix 01 Computer Science & Engineering CS 02 Electronics & Communication Engineering EC 03 Electronics & Computer Science Engineering ES 04 Electrical & Electronics Engineering EE 05 Mechanical Engineering ME 06 Printing Technology PT INDUCTION PROGRAM: A mandatory induction program for first semester students is designed for one week. This unique one-week immersion foundation programme designed especially for the fresher’s, includes a wide range of activities right from workshops, lectures and seminars by eminent people, visits to local areas, familiarization to branch, department and innovations, physical activity, yoga, literacy, sports tournaments, social work and much more. The programme is designed to mould students into well- rounded individuals, aware and sensitized to local and global conditions and foster their creativity, improve their level of confidence, to involve with the existing environment, inculcate values and ethics, and help students to discover their passi
+
+The passage does not directly list the programme outcomes but provides context for them in the induction program description.","43,9,1",58.16,0,,
+6,easy,What mathematics courses are mentioned?,"Page 8 mentions the following mathematics courses:
+
+1. 0-0-1-0: One hour dedicated to sessions, group discussions, and even industrial visits pertaining to a specific subject for better learning.
+2. 0-0-1-1: One credit dedicated to sessions, group discussions, and even industrial visits pertaining to a specific subject for better learning.
+
+The courses are not explicitly listed, but the descriptions indicate that they involve sessions, group discussions, and visits to industrial sites, which are typical characteristics of mathematics courses.","7,3,8",35.37,0,,
+7,easy,What basic science subjects are listed?,"Basic Science courses (BSC) are listed as follows:
+
+- Engineering Mathematics I (1 credit)
+- Engineering Physics (1 credit)
+- Biology for Engineers (1 credit)
+- Engineering Mathematics II (1 credit)
+- Engineering Chemistry (1 credit)
+- Engineering Mathematics III (1 credit)
+
+These courses span across semesters 1, 2, and 3.","3,4,99",32.97,0,,
+8,easy,What programming subjects are listed?,"The programming subjects listed in the document are:
+1. **C Programming**
+   - Books: 1. E. Balaguruswamy, Programming in ANSI C, 3rd edition., Tata McGraw Hill, New Delhi, 2018.
+   - Reference Books: 1. B. Gottfried, Programming with C, 2nd edition, Tata McGraw Hill, New Delhi, 2006.
+   - Notes: 2. K. N. King. C Programming: A Modern Approach, 2nd edition, W. W. Norton & Company, 2008.
+   - Internal Continuous Assessment (Maximum Marks: 100) 60% - Tests (minimum 2).
+   - Course Objectives: 
+     - To provide learners an insight into Python programming.
+     - Develop programming skills to manage the development of software systems.
+     - To cover programming environment, important instructions, data representations, intermediate level features.
+     - To understand object oriented programming and file data processing of Python.
+     - To provide foundation to develop web applications, machine learning, and Artificial Intelligence-based applications and tools, Data science and Data visualization applications.
+     - To understand object and classes.
+     - To familiarize the concept of multithreading concepts.
+     - To familiarize the graphical user interface.
+
+2. **Python Programming** 
+   - Notes: 1. Python Programming for Machine Learning: 3-0-0-3, Pre-requisites: NIL, Course Objectives: To provide learners an insight into Python programming, Develop programming skills to manage the development of software systems, To cover programming environment, important instructions, data representations, intermediate level features, To understand object oriented programming and file data processing of Python, To provide foundation to develop web applications, machine learning, and Artificial Intelligence-based applications and tools, Data science and Data visualization applications.
+
+3. **Java Programming**
+   - Notes: 2. Java Programming: Object-Oriented Concepts, Pre-requisites: NIL, Course Objectives: To provide learners an insight into Java programming, Develop programming skills to manage the development of software systems, To cover programming environment, important instructions, data representations, intermediate level features, To understand object oriented programming and file data processing of Java, To familiarize the concept of multithreading concepts, To familiarize the graphical user interface.
+
+4. **C++**
+   - Book: 3. E. Balaguruswamy, Programming in ANSI C, 3rd edition., Tata McGraw Hill, New Delhi, 2018.
+   - Notes: 5. Computer basics programming in C, 6th edition, PHI Learning.
+
+5. **Java Programming**
+   - Notes: 2. Java Programming: Object-Oriented Concepts, Pre-requisites: NIL, Course Objectives: To provide learners an insight into Java programming, Develop programming skills to manage the development of software systems, To cover programming environment, important instructions, data representations, intermediate level features, To understand object oriented programming and file data processing of Java, To familiarize the concept of multithreading concepts, To familiarize the graphical user interface.
+
+6. **Python for Machine Learning**
+   - Notes: 1. Python Programming for Machine Learning: 3-0-0-3, Pre-requisites: NIL, Course Objectives: To provide learners an insight into Python programming, Develop programming skills to manage the development of software systems, To cover programming environment, important instructions, data representations, intermediate level features, To understand object oriented programming and file data processing of Python, To provide foundation to develop web applications, machine learning, and Artificial Intelligence-based applications and tools, Data science and Data visualization applications.
+
+These programming subjects are listed in the syllabus and reference books provided in the document.","60,105,100",177.42,0,,
+9,easy,What laboratory courses are mentioned?,"The document does not specify any particular laboratory courses, only the general concept of laboratory sessions and mini projects being included in the mandatory credits for Bachelor of Technology (B. Tech.) in a specific course. However, it states that ""Laboratory sessions & Mini Project 10 Total Mandatory Credits 173"" on page 6, which implies there are laboratory courses or sessions.","3,7,8",25.4,0,,
+10,easy,What credit information is provided?,"The credit information provided includes mandatory courses, non-credit courses, and specific course credits for each semester. Here are the relevant credits:
+
+1. **Mandatory Non-credit Courses (P/F) with grade:**
+   - 0 credit
+
+2. **Laboratory sessions & Mini Project:**
+   - 10 credits
+
+3. **Total Mandatory Credits:**
+   - 173 credits
+
+4. **Value Added Course (Optional):**
+   - 12 credits
+
+The document does not mention any specific credit distribution for internships, project work, seminars, or viva voce, but it does provide the total credit distribution for mandatory courses, which totals 173 credits.","6,3,4",47.12,0,,
+11,hard,Explain the relationship between programme outcomes and engineering knowledge.,"The relationship between the program outcomes and engineering knowledge is that the outcomes are designed to provide students with the ability to understand their responsibilities towards society, analyze environmental and societal problems, and evaluate existing systems. It implies that the program aims to equip students with both theoretical and practical knowledge in order to apply their understanding to real-world scenarios and design solutions.","43,4,80",27.98,0,,
+12,hard,Compare basic science and engineering science courses.,"Engineering Mathematics I and Engineering Mathematics II are both Basic Science courses, while Engineering Mathematics III is an Engineering Science course. Therefore, Engineering Mathematics I and Engineering Mathematics II are part of the Basic Science curriculum, whereas Engineering Mathematics III is part of the Engineering Science curriculum.","4,3,1",26.6,0,,
+13,hard,Explain the credit requirements.,"The credit requirements are as follows:
+
+- Mandatory Non-credit Courses (P/F) with grade: 12 credits
+- Laboratory Sessions & Mini Project: 10 credits
+- Total Mandatory Credits: 173 credits","6,80,3",25.77,0,,
+14,hard,What academic structure is described?,The academic structure described is the B.Tech Computer Science and Engineering programme at the University of Calicut.,"59,1,1",24.05,0,,
+15,hard,Identify course categories with examples.,"Module I: Engineering Mathematics (10 hours) - Complex Analysis - Cauchy's integral formula, Taylor series, Laurent series, singularities, residues, residue theorem. Module II: Engineering Physics (10 hours) - Thermodynamics - Laws of thermodynamics, properties of gases, phase diagrams, heat engines, refrigeration cycles. Module III: Linear Algebra (12 hours) - Vector spaces, subspaces, linear span, linear independence, basis, dimension, orthogonal and orthonormal sets, inner product spaces, Gram-Schmidt orthogonalization process. Module IV: Software Engineering (12 hours) - Software Development Lifecycle models - Agile, Waterfall, Rapid Prototyping, Object-Oriented Analysis and Design. Module V: Software Maintenance (10 hours) - Software Maintenance Characteristics, Software Reverse Engineering, Maintenance Process Models, Estimation of Maintenance Cost.
+
+These modules provide examples of course categories with examples from the given document passages.","72,77,65",45.45,0,,
+16,hard,How does the curriculum support practical skills?,"Based on the information provided, the curriculum supports practical skills through the inclusion of modules such as ""Overview of Life Skills"" and ""Presentation Skills"". These modules focus on real-world application and the ability to communicate effectively, which is crucial for problem-solving and teamwork. The document does not provide explicit information about problem-solving or team dynamics being specifically supported, but the modules listed are designed to help students develop these skills.","84,1,2",28.6,0,,
+17,hard,Summarise the programme outcomes.,"The program outcomes stated in the document are:
+
+1. ""Understand the importance of his / her responsibilities towards society.""
+2. ""Analyze the environmental and societal problems/issues and to design solutions for the same.""
+3. ""Evaluate the existing system and to""
+
+These outcomes are presented in the COURSE OUTCOMES section on page 9, which follows the introduction of the department and course prefix table.","43,9,1",25.48,0,,
+18,hard,What semester allocation information is provided?,"The document provides semester allocation information for the upcoming academic year, 2024 Syllabus. Specifically, it mentions:
+
+- Page 90: 2024 Syllabus – University of Calicut Page 1 SEMESTER - 4
+- Page 71: 2024 Syllabus – University of Calicut Page 1 SEMESTER - 3
+- Page 49: 2024 Syllabus – University of Calicut Page 1 SEMESTER - 2
+
+So, the information provided is that the semester allocation for the 2024 academic year is divided into four semesters, with the following specific pages containing the 2024 Syllabus for each semester:
+
+- Semester 1: Page 90
+- Semester 2: Page 49
+- Semester 3: Page 71
+- Semester 4: Page 90","90,71,49",29.88,0,,
+19,hard,Explain the role of mathematics and programming.,"In the context of the provided syllabus, mathematics and programming play significant roles in several aspects:
+
+1. **Mathematics:**
+   - Mathematics is used in the course ""Engineering Mathematics I"" where it focuses on basic mathematical principles and concepts. For instance, the text book mentions topics such as relations and functions, propositional logic, predicate logic, and truth tables.
+   - The course ""Engineering Mathematics II"" delves into more advanced mathematical concepts like polynomials and modular arithmetic, which are foundational for many engineering applications.
+   - ""Engineering Graphics"" uses mathematical principles to analyze and design engineering drawings, emphasizing the application of geometry and algebra.
+   - ""Programming for Problem Solving using C"" teaches programming as a means to solve engineering problems, thereby using logic and problem-solving techniques that are rooted in mathematical thinking.
+   - ""Programming for Problem Solving using C"" also emphasizes the importance of mathematics in developing algorithms and understanding computational models.
+
+2. **Programming:**
+   - Programming is crucial in ""Engineering Graphics"" where it involves the use of mathematical concepts to represent and analyze engineering drawings.
+   - ""Programming for Problem Solving using C"" teaches skills that are essential in computer science and engineering, including algorithm design, data structures, and computational techniques.
+   - Programming is also used in ""Biology for Engineers"" where programming is applied to analyze biological data and models.
+   - ""Programming for Problem Solving using C"" includes exercises that promote the understanding of how programming is used to solve problems in various engineering fields.
+
+The syllabus underscores the interconnectedness between mathematics and programming, as both subjects are essential tools for engineers to solve complex problems and design effective solutions in various engineering fields.","92,4,73",90.5,0,,
+20,hard,Summarise the academic requirements.,"The academic requirements outlined in the document include:
+
+- A student can minor in their specific interest by customizing an Engineering degree.
+- Upon completion, a student will be better equipped for interdisciplinary research and better employability.
+- Four courses identified for each minor and these courses may include one or more foundation courses. 
+- The required total credits to award B.Tech with Minor is 1.","7,1,1",41.84,0,,
+21,unanswerable,What is my personal university roll number?,I could not find this information in the document.,"111,8,53",28.7,0,,
+22,unanswerable,What marks did I score in my last examination?,I could not find this information in the document.,"60,36,78",16.09,0,,
+23,unanswerable,What is my home address?,"""I could not find this information in the document.""","66,55,41",24.84,0,,
+24,unanswerable,What will tomorrow's weather be?,I could not find relevant information in the uploaded document.,,0.67,0,,
+25,unanswerable,What is my bank balance?,"""I could not find this information in the document.""",67,14.69,0,,
